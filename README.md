@@ -97,6 +97,3 @@ Pipeline operational boundaries are decoupled into `src/config.py` for easy adju
 | `vibration_mm_s` | 0.0 mm/s | 15.0 mm/s | Structural mechanical fatigue limits |
 | **Pipeline SLA** | *N/A* | *15 Minutes* | Maximum allowed latency for incoming files |
 
-```
-
----
